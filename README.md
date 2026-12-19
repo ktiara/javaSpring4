@@ -54,3 +54,14 @@ logging.level.org.hibernate.SQL=DEBUG
 - **OpenAPI JSON:** `http://localhost:8080/v3/api-docs`[cite: 33]
 - **H2 Console:** `http://localhost:8080/console` (JDBC URL: `jdbc:h2:mem:testdb`)[cite: 57, 58]
 - **Products API:** `http://localhost:8080/api/v1/products`[cite: 25, 36]
+
+
+## Screenshots
+
+### Home page
+
+![Home page](src/main/resources/screenshots/hello.png)
+
+### Personalized greeting
+
+![Personalized greeting](src/main/resources/screenshots/greeting.png)
